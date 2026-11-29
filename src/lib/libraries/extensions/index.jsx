@@ -428,7 +428,7 @@ import onegpioRpiPicoInsetIconURL from './onegpioRpiPico/onegpioRpiPico-small.pn
 
 //neublamod
 import unknownsmallicon from './Neublamod/Placeholder-small.svg';
-import unknownthumbnail from '.Neublamod/placeholderpm.svg';
+import unknownthumbnail from './Neublamod/placeholderpm.svg';
 import AlmejaExtensionGalleryicon from './Extensionsandthumbnails/alejo14ext.svg';
 import Andreitom1ExtensionCollectionicon from './Extensionsandthumbnails/Andreitom1sExtensionCollection.png';
 import Pooiod7extgalleryicon from './Extensionsandthumbnails/P7ExtGalleryCover.png';
