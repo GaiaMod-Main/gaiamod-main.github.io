@@ -77,6 +77,7 @@ import ccwIcon from './gandi-ide/gandiidelogo.png';
 import penguinmodLibraryExtensionIcon from './penguinmod/library.svg';
 import sharkpoolGalleryIcon from './penguinmod/sharkpool-library.svg';
 import tutelmodLibraryExtensionIcon from './tutelmod/library.png';
+import callumLibraryExtensionIcon from './callumjt/library.svg';
 
 import ExtForgeIcon from './penguinmod/extforge.svg';
 
