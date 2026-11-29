@@ -30,7 +30,7 @@ import extensionIcon from '../components/action-menu/icon--sprite.svg';
 import PMExtensions from '../lib/libraries/extensions/index.jsx';
 import ExtensionPackManager from '../components/nb-extension-pack-manager/extension-pack-manager.jsx';
 
-import defaultExtensionBanner from '../lib/libraries/extensions/potentiamod/placeholder.png';
+import defaultExtensionBanner from '../penguinmod/extensions/placeholder.png';
 
 import defaultICON from '../lib/libraries/extensions/icons/placeholder.svg';
 import POTIcon from '../lib/libraries/extensions/icons/potentiamod.svg';
