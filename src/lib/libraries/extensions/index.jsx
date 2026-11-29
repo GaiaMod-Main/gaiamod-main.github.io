@@ -196,6 +196,7 @@ import pmOperatorsExpansionExtensionIcon from './penguinmod/extensions/operators
 // default icon if one is not made yet...
 import defaultExtensionIcon from './penguinmod/extensions/placeholder.png';
 
+import gsaColorUtilExtensionIcon from './Extensionsandthumbnails/ColorUtilityBlocks.png';
 
 // um...
 import turboBuilderIcon from './gaiamod/turbobuilder.png';
