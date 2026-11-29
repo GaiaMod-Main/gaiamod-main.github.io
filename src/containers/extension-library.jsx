@@ -135,6 +135,7 @@ const TRUSTED_LOADEXT_ORIGINS = [
     'https://raw.githubusercontent.com/Dinosaurmod',
     'https://dimka-10.github.io',
     'https://crispstrobe.github.io',
+    'https://raw.githubusercontent.com', // mostly untrusted
     'http://localhost:5173', // for development
     'http://localhost:3000' // for development
 ];
