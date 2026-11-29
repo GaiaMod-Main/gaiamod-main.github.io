@@ -3319,7 +3319,7 @@ const menuItems = [
     {
         name: 'Color Utility Blocks',
         extensionId: 'colors',
-        iconURL: gsaColorUtilExtensionIcon,
+        iconURL: ,
         tags: ['penguinmod'],
         description: 'Converters for Hex, RGB, HSV and Decimal colors and other color related things.',
         featured: true
@@ -10577,7 +10577,7 @@ const menuItems = [
     {
         name: 'Cattymod Extension Gallery',
         href: 'https://cattymod.app/extensions/',
-        extensionId: 'CattymkdExtensionLibrary',
+        extensionId: 'cattymodextgalleryIcon',
         iconURL: cattymodextgalleryIcon,
         description: 'Browse and load extensions made for CattyMod.',
         tags: ['cattymod', 'library'],
