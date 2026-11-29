@@ -5,7 +5,7 @@ import React from 'react';
 import VM from 'scratch-vm';
 import {defineMessages, injectIntl, intlShape} from 'react-intl';
 import log from '../lib/log';
-import {manuallyTrustExtension} from './tw-security-manager.jsx';
+import {manuallyTrustExtension} from './tw-security-manager-unsandboxed.jsx';
 
 import extensionLibraryContent, {
     galleryStatusItems
