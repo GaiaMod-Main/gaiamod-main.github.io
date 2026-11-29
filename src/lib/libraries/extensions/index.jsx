@@ -197,6 +197,7 @@ import pmOperatorsExpansionExtensionIcon from './penguinmod/extensions/operators
 // default icon if one is not made yet...
 import defaultExtensionIcon from './penguinmod/extensions/placeholder.png';
 
+//
 import gsaColorUtilExtensionIcon from './Extensionsandthumbnails/ColorUtilityBlocks.png';
 
 // um...
@@ -3322,7 +3323,7 @@ const menuItems = [
     {
         name: 'Color Utility Blocks',
         extensionId: 'colors',
-        iconURL: ,
+        iconURL: gsaColorUtilExtensionIcon,
         tags: ['penguinmod'],
         description: 'Converters for Hex, RGB, HSV and Decimal colors and other color related things.',
         featured: true
