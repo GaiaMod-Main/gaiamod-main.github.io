@@ -216,6 +216,7 @@ import SuperStorage from './SuperStorage/SuperStorage.svg';
 import NoahgptThumb from './noahgpt/costume1.svg';
 import pythonsnailIcon from './python/py.svg';
 import mapIconURL from './maps/openstreetmap.jpg';
+import blocklyIconURL from './blockly/blockly.png';
 
 //ziplox
 import ziploxIcon from './Extensionsandthumbnails/dog.png';
