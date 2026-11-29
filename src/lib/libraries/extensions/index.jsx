@@ -10474,7 +10474,7 @@ const menuItems = [
     },
 	{
         name: 'SharkPool\'s Extension Collection',
-        href: 'https://sharkpool-sp.github.io/SharkPools-Extensions/,
+        href: 'https://sharkpool-sp.github.io/SharkPools-Extensions/',
         extensionId: 'special_sharkpoolExtensionLibrary',
         iconURL: sharkpoolGalleryIcon,
         description: 'Tons of extensions created by SharkPool.\n\nClick on an extension while this menu is open to add it to your project.',
@@ -10506,7 +10506,7 @@ const menuItems = [
     },
 	{
         name: 'CapivaraMod Extension Gallery',
-        href: 'https://capivaramod.github.io/extensions/,
+        href: 'https://capivaramod.github.io/extensions/',
         extensionId: 'CapivaramodExtensionLibrary',
         iconURL: capivaragalleryIcon,
 		insetIconURL: capivaramodinsetIcon,
@@ -10518,7 +10518,7 @@ const menuItems = [
     },
 	{
 		name: 'electricprogramming\'s Extension Gallery',
-        href: 'https://electricprogramming-scratch-exts.vercel.app/,
+        href: 'https://electricprogramming-scratch-exts.vercel.app/',
         extensionId: 'electricprogrammingExtensionGallery',
         iconURL: defaultExtensionIcon,
         description: 'see all of electricprogramming\'s Extensions. Opens in a new tab.',
@@ -10528,7 +10528,7 @@ const menuItems = [
     },
     {
         name: 'Andreitom1\'s Extension Collection',
-        href: 'https://tomtomproductions.neocities.org/extension_collection,
+        href: 'https://tomtomproductions.neocities.org/extension_collection',
         extensionId: 'Andreitom1ExtensionCollection',
         iconURL: Andreitom1ExtensionCollectionicon,
         description: 'see all of Andreitom1\'s Extensions. Opens in a new tab.',
