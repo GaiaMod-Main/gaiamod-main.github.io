@@ -10541,7 +10541,7 @@ const menuItems = [
         href: 'https://alejo14.vercel.app/extensions.html',
         extensionId: 'almegaExtensionLibrary',
         iconURL: AlmejaExtensionGalleryicon,
-        descriptimport: 'see all of almejas Extensions. Opens in a new tab.',
+        description: 'see all of almejas Extensions. Opens in a new tab.',
         credits: 'alejo 2014',
         tags: ['library'],
         featured: true
