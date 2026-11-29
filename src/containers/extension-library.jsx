@@ -115,6 +115,7 @@ const TRUSTED_LOADEXT_ORIGINS = [
     'https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main', // Some people cant connect to vercel
     'https://pen-group.github.io',
     'https://gaiamod-main.github.io',
+    'https://potentiamod.github.io',
     'http://localhost:5173', // for development
     'http://localhost:3000' // for development
 ];
