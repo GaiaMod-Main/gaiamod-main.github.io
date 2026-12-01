@@ -8616,6 +8616,60 @@ const menuItems = [
         tags: ['Lemons Gallery'],
         extDeveloper: 'BludIsAnLemon, Mistium, 0znzw.'
 	},
+    {
+        name: 'HTML',
+        extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/html.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Create, style, and manage interactive HTML overlay elements directly on the stage.',
+        featured: true,
+        tags: ['allay']
+    },
+    {
+        name: 'Tiles (UPDATED)',
+        extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/tiles.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Build scrollable grids of interactive cards with titles, descriptions, thumbnails, and custom CSS styling.',
+        featured: true,
+        tags: ['allay']
+    },
+    {
+        name: 'On-screen Controls',
+        extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/controls.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Customisable multitouch controls for any game.',
+        featured: true,
+        tags: ['allay']
+    },
+    {
+        name: 'Simple Console',
+        extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/console.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Display an on-screen text console overlay for logging messages and prompting user input.',
+        featured: true,
+        tags: ['allay']
+    },
+    {
+        name: 'Ollama',
+        extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/ollama.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Send prompts to local or remote Ollama AI models and customize system messages.',
+        featured: true,
+        tags: ['allay']
+    },
+    {
+        name: 'Simple Hashing',
+        extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/hashing.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Generate SHA-256 cryptographic hashes from any text string.',
+        featured: true,
+        tags: ['allay']
+	},
 	{
 		name: 'HTML5 Elements',
         extensionId: 'html5',
