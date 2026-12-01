@@ -8619,7 +8619,7 @@ const menuItems = [
     {
         name: 'HTML',
         extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/html.js',
-        iconURL: defaultExtensionIcon,
+        iconURL: 'https://greedyallay.github.io/extensions/resources/html.png',
         insetIconURL: unknownsmallicon,
         description: 'Create, style, and manage interactive HTML overlay elements directly on the stage.',
         featured: true,
@@ -8628,7 +8628,7 @@ const menuItems = [
     {
         name: 'Tiles (UPDATED)',
         extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/tiles.js',
-        iconURL: defaultExtensionIcon,
+        iconURL: 'https://greedyallay.github.io/extensions/resources/tiles.png"',
         insetIconURL: unknownsmallicon,
         description: 'Build scrollable grids of interactive cards with titles, descriptions, thumbnails, and custom CSS styling.',
         featured: true,
@@ -8637,7 +8637,7 @@ const menuItems = [
     {
         name: 'On-screen Controls',
         extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/controls.js',
-        iconURL: defaultExtensionIcon,
+        iconURL: 'https://greedyallay.github.io/extensions/resources/controls.png',
         insetIconURL: unknownsmallicon,
         description: 'Customisable multitouch controls for any game.',
         featured: true,
@@ -8646,7 +8646,7 @@ const menuItems = [
     {
         name: 'Simple Console',
         extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/console.js',
-        iconURL: defaultExtensionIcon,
+        iconURL: 'https://greedyallay.github.io/extensions/resources/console.png"',
         insetIconURL: unknownsmallicon,
         description: 'Display an on-screen text console overlay for logging messages and prompting user input.',
         featured: true,
@@ -8655,7 +8655,7 @@ const menuItems = [
     {
         name: 'Ollama',
         extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/ollama.js',
-        iconURL: defaultExtensionIcon,
+        iconURL: 'https://greedyallay.github.io/extensions/resources/ollama.png"',
         insetIconURL: unknownsmallicon,
         description: 'Send prompts to local or remote Ollama AI models and customize system messages.',
         featured: true,
@@ -8664,7 +8664,7 @@ const menuItems = [
     {
         name: 'Simple Hashing',
         extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/hashing.js',
-        iconURL: defaultExtensionIcon,
+        iconURL: 'https://greedyallay.github.io/extensions/resources/hashing.png"',
         insetIconURL: unknownsmallicon,
         description: 'Generate SHA-256 cryptographic hashes from any text string.',
         featured: true,
