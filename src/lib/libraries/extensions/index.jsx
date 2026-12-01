@@ -10140,6 +10140,15 @@ const menuItems = [
         description: '🛠️ (Experimental) A high-level programming language based on Scratch.',
         credits: 'FurryR',
         featured: true
+	},
+	{
+        name: 'Uk map',
+        extensionId: 'scratch3-uk-map-extension',
+        iconURL: ukmapIcon,
+        tags: ['othermods'],
+        description: 'no description provided :(.',
+        credits: 'Dalelane',
+        featured: true
     },
 	{
         name: 'OneGpio Arduino',
