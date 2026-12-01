@@ -9260,8 +9260,62 @@ const menuItems = [
             featured: true,
             extDeveloper: 'MikeDev',
             internetConnectionRequired: false
-		},
-	    {
+	},
+    {
+        name: 'Assets Store',
+        extensionId: 'https://raw.githubusercontent.com/bahr-projects/bahr-projects.github.io/refs/heads/main/turbostore/versions/v0.1.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Browse, search, and add community costumes, sounds, sprites, and extensions directly into your project.',
+        featured: false,
+        tags: ['othermods']
+    },
+    {
+        name: 'Snap! Utilities',
+        extensionId: 'https://raw.githubusercontent.com/PenguinModding/PenguinModding.github.io/main/hosted-extensions/cattos-extension.xml',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Adds Snap! custom blocks for dictionaries, vectors, set operations, error handling, and advanced list utilities.',
+        featured: false,
+        tags: ['othermods']
+    },
+    {
+        name: 'Threads',
+        extensionId: 'https://raw.githubusercontent.com/the-can-of-soup/pm_threads/main/soup_threads.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Take full control of the sequencer so you can fix all of those pesky one-frame-off bugs.',
+        featured: false,
+        tags: ['othermods']
+    },
+    {
+        name: 'Speech to Text',
+        extensionId: 'https://raw.githubusercontent.com/PenguinModding/PenguinModding.github.io/main/hosted-extensions/wiis-extension.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Continuously transcribe spoken audio into text using browser speech recognition.',
+        featured: false,
+        tags: ['othermods']
+    },
+    {
+        name: 'Image Utils',
+        extensionId: 'https://raw.githubusercontent.com/PenguinModding/PenguinModding.github.io/main/hosted-extensions/image-utils.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Create, edit, blend, and manipulate pixel images, textures, and gradients.',
+        featured: false,
+        tags: ['othermods']
+    },
+    {
+        name: 'Mutable Objects',
+        extensionId: 'https://raw.githubusercontent.com/PenguinModding/PenguinModding.github.io/main/hosted-extensions/mutable-objects.js',
+        iconURL: defaultExtensionIcon,
+        insetIconURL: unknownsmallicon,
+        description: 'Combine all of the benefits of Lists and Arrays, and more! Supports infinite recursion and has cross-compat with Arrays and Iterators.',
+        featured: false,
+        tags: ['othermods']
+	},
+	{
         name: 'Ada Browser',
         tags: ['othermods'],
         extensionId: 'adabrowser',
