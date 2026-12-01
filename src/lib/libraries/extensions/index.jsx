@@ -136,6 +136,7 @@ import lilyTempVariablesExtensionIcon from './penguinmod/orgtw/TempVariables2.sv
 
 // more icons so they arent just red when the extension color is not red
 import gsaTempVariablesExtensionIcon from './penguinmod/extensions/tempvariables.svg';
+import gsaColorUtilExtensionIcon from './penguinmod/extensions/colorutil.png';
 import jgIframeExtensionIcon from './penguinmod/extensions/iframe.png';
 import jgExtendedAudioExtensionIcon from './penguinmod/extensions/extendedaudio.png';
 import jgScratchAuthExtensionIcon from './penguinmod/extensions/scratchauth2.svg';
@@ -196,9 +197,6 @@ import pmOperatorsExpansionExtensionIcon from './penguinmod/extensions/operators
 
 // default icon if one is not made yet...
 import defaultExtensionIcon from './penguinmod/extensions/placeholder.png';
-
-//
-import gsaColorUtilExtensionIcon from './Extensionsandthumbnails/ColorUtilityBlocks.png';
 
 // um...
 import turboBuilderIcon from './gaiamod/turbobuilder.png';
