@@ -146,6 +146,7 @@ import pmInlineBlocksExtensionIcon from './penguinmod/extensions/inlineblocks.pn
 import jgPackagerApplicationsExtensionIcon from './penguinmod/extensions/packagedApplications.png';
 import jgPackagerApplicationsInsetExtensionIcon from './penguinmod/extensions/packagedApplications_inset.png';
 import spJSONExtensionIcon from './penguinmod/extensions/sp_json.svg';
+import SplitComplexExtensionIcon from './penguinmod/extensions/SplitComplex.png';
 
 // import jgTweeningExtensionIcon from './penguinmod/extensions/tween.png';
 import jgsilvxrcatInterfacesExtensionIcon from './penguinmod/extensions/interfaces2.png';
