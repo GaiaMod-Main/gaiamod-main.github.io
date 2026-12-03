@@ -590,7 +590,7 @@ const menuItems = [
         ),
         featured: true
     },
-	{
+	{   // scratch
       extensionId: 'https://extensions.turbowarp.org/lab/video-sprites.js',
       name: 'Video Sprites',
       description: 'Replace sprites with a live video feed.',
@@ -867,7 +867,7 @@ const menuItems = [
         tags: ['potentia'],
         extDeveloper: 'GaiaWindWave90'
 	},
-	{
+	{    // gaiamod
         name: 'Gaia Utilities',
         extensionId: 'https://gaiamod-main.github.io/extensions/GaiaWindWave90/GaiaBlocks.js',
         credits: 'GaiaWindWave90 with some blocks from other users.',
@@ -955,7 +955,7 @@ const menuItems = [
             description: 'Edited version of the Fire in the Hole extension.',
             featured: true
 	},
-	{
+	{   // turbowarp
 	   extensionId: 'https://extensions.turbowarp.org/stretch.js',
        name: 'Stretch',
        description: 'Stretch sprites horizontally or vertically.',
@@ -2072,7 +2072,7 @@ const menuItems = [
             description: 'Weird new blocks. Replaced by Sensing Expansion.',
             featured: true
 	},
-	{
+	{    // penguinmod
 		name: 'Shovel Debugger',
         description: 'Shovel\'s improved and feature rich debugger!',
         extensionId: 'https://extensions.penguinmod.com/extensions/TheShovel/shoveldebugger.js',
@@ -2393,8 +2393,8 @@ const menuItems = [
 		insetIconURL: penguinmodIcon,
 		customInsetColor: '#00c3ff',
 		featured: true
-    },
-            {
+    }, 
+	{
         name: 'Stylus',
         description: 'Get the pressure and tilt of a stylus or graphic tablet',
         extensionId: 'https://extensions.penguinmod.com/extensions/sourdoggy/stylus extension.js',
@@ -3360,7 +3360,7 @@ const menuItems = [
         extDeveloper: 'jwklong',
         featured: true
     },
-	{
+	{   // sharkpool
 	  name: 'Sharktilities',
       description: 'Various utility blocks for various operations',
       credits: 'SharkPool',
@@ -4105,7 +4105,7 @@ const menuItems = [
       tags: ['sharkpool'],
 	  featured: true
 	},
-	{
+	{    // arkide
 		name: 'ArkIDE additions',
         extensionId: 'https://extensions.arkide.site/extensions/Ark/arkide-additons.js',
         credits: 'Ark',
@@ -4226,7 +4226,7 @@ const menuItems = [
         credits: "Askyy",
 		featured: true
 	},
-	{
+	{    // electramod
 		name: 'Debugger Console',
         description: 'Based on Turbowarp CN\'s Debugger by NOname',
         extensionId: 'https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/debuggerconsole.js',
@@ -4292,7 +4292,7 @@ const menuItems = [
         tags: ['electramod'],
         featured: true
 	},
-	{
+	{         // dinosaurmod
 		    name: 'Extra Inputs',
             extensionId: 'https://gabsthecuriouskid.github.io/DinosaurModExtensions/extensions/extrainputs.js',
             tags: ['dinosaurmod'],
@@ -4483,7 +4483,7 @@ const menuItems = [
         extDeveloper: 'MrIncredibleMaker',
         featured: true
 	},
-	{
+	{    // snail ide
 		name: 'Rounding+',
         description: 'Expansion to the rounding blocks',
         extensionId: 'https://snail-ide-extensions-gallery.vercel.app/extensions/CharCoalAfterLife/rounding.js',
@@ -4633,7 +4633,7 @@ const menuItems = [
         description: "Similar to the JavaScript extension but for TypeScript",
         featured: true
 	},
-	{
+	{    // Acidmod
 		name: 'AcidMod Test',
         extensionId: 'https://acidmod.js.org/extensions/AcidMod/test.js',
         credits: 'AcidMod',
@@ -4677,7 +4677,7 @@ const menuItems = [
         description: 'Interact with your developer console.',
         featured: true
 	},		
-	{
+	{    // ConiBlocks
         name: 'Cryptography',
         extensionId: 'https://extensions.turbowarp.org/cryptography.js',
         iconURL: require('../Extensionsandthumbnails/cryptography.png'),
@@ -4707,7 +4707,7 @@ const menuItems = [
         collaborator: 'ConiBlocks',
         featured: true
 	},
-	{
+	{    // ziplox
         name: 'Music Plus',
         extensionId: 'https://ziplox.neocities.org/extensions/scripts/musicplus.js',
         iconURL: require('../Extensionsandthumbnails/musicplus.svg'),
@@ -4761,8 +4761,8 @@ const menuItems = [
         description: 'Hide your text in the sneakiest ways directly within the Penguinmod editor!',
         collaborator: 'Ziplox',
         featured: true
-    },
-	{
+},
+{    // Cattymod
     name: 'Modals',
     extensionId: 'https://cattymod.app/extensions/modals.js',
     iconURL: modalsIcon,
@@ -4839,7 +4839,7 @@ const menuItems = [
     tags: ['cattymod', 'puzzles'],
     credits: 'Noahscratch493'
 },
-{
+{        //Applele mod
         name: 'Applele Blocks',
         extensionId: 'https://dimixixixiixix.github.io/Applele-extensions-idk-/Extensions/Applele',
         iconURL: 'https://dimixixixiixix.github.io/Applele-extensions-idk-/banners/applele.png',
@@ -4916,7 +4916,7 @@ const menuItems = [
         tags: ['applele', 'operators', 'math', 'strings'],
         extDeveloper: 'Dimix'
     },
-	{
+	{    // nitro bolt
 		name: 'Vectors',
         extensionId: 'https://extensions.nitrobolt.org/ddededodediamante/Vectors.js',
         credits: 'ddededodediamante',
@@ -4970,7 +4970,7 @@ const menuItems = [
         description: '3D physics using ODE.',
         featured: true
 	},
-	{
+	{    // dash blocks
 		name: 'Playgama Bridge SDK',
         description: 'Blocks that initialize and interact with the Playgama Bridge SDK. Official.',
         extensionId: 'https://github.com/playgama/bridge-scratch/releases/latest/download/PlaygamaBridge.js',
@@ -5138,14 +5138,14 @@ const menuItems = [
 		customInsetColor: '#F98947',
 		featured: true
 	},
-	{
+	{    // mistwarp
 		name: 'Async Skins',
         extensionId: 'https://extensions.mistium.com/featured/Async%20Skins.js',
         credits: 'Mistium',
         iconURL: 'https://raw.githubusercontent.com/Mistium/extensions.mistium/main/images/Async%20Skins.png',
         tags: ['mistwarp'],
         insetIconURL: mistwarpIcon,
-       customInsetColor: '#D399E5',
+        customInsetColor: '#D399E5',
         description: 'Have your sprites render as other images or costumes.',
         featured: true
     },
@@ -5389,7 +5389,7 @@ const menuItems = [
         internetConnectionRequired: true,
         featured: true
     },
-	{
+	{  // AstraEditor 
 	  extensionId: 'https://editors.astras.top/extensions/cyberexplorertools.js',
       name: 'Cyberexplorer\'s Toolbox Mini',
       description: 'A toolbox mini.',
@@ -5631,7 +5631,7 @@ const menuItems = [
       credits: 'NTawa',
 	  featured: true
 	},
-    {
+    {    // Openwarp
         name: 'Cloud Variables+',
         extensionId: 'https://rw-extensions.pages.dev/yesshape/cloudvariablesplus.js',
         iconURL: 'https://rw-extensions.pages.dev/yesshape/images/cloudvariablesplus.svg',
@@ -5730,7 +5730,7 @@ const menuItems = [
         tags: ['ow'],
         extDeveloper: 'Yesshape'
 	},
-    {
+    {    // CapivaraMod 
         name: 'Matrix (capivara)',
         extensionId: 'https://capivaramod.github.io/extensions/capivaramod/matrix',
         iconURL: 'https://capivaramod.github.io/extensions/images/capivaramod/matrix.png',
@@ -5906,7 +5906,7 @@ const menuItems = [
         tags: ['capivara'],
         extDeveloper: 'CapivaraMod'
     },
-	{
+	{  // bilup
 	  extensionId: 'https://extensions.bilup.org/colortools.js',
       name: 'Color Toolset',
       description: 'Tons of color-related tools, meow. you can mix colors, invert them, find complementary colors, convert formats, and more — super useful tools, meow',
@@ -5983,7 +5983,7 @@ const menuItems = [
 	  customInsetColor: '#75C1C4',
 	  featured: true
 	},
-	{
+	{         // 02Engine
 		    extensionId: 'https://extensions.02engine.02studio.xyz/extension/kylin.js',
             name: 'kylin',
             description: 'Kylin is the first-ever obfuscator for Scratch (Turbowarp) that enables you to encrypt your project, preventing it from being stolen or hacked.',
@@ -6522,7 +6522,7 @@ const menuItems = [
 	     	customInsetColor: '#00BAAD',
             featured: true
 	},
-	{
+	{    // remixwarp 
         name: 'Pathfinding',
         extensionId: 'https://rw-extensions.pages.dev/remixwarp/pathfinding/寻路.js',
         iconURL: 'https://rw-extensions.pages.dev/remixwarp/pathfinding/寻路.png',
@@ -6588,7 +6588,7 @@ const menuItems = [
         tags: ['rw'],
         extDeveloper: 'Arkos, 朱元翔'
 	},
-	{
+	{    // gandi ide
 		name: 'Better Quake',
         extensionId: 'https://raw.githubusercontent.com/Gandi-IDE/custom-extension/refs/heads/main/extensions/QuakeStudio/BetterQuake/BetterQuake.js',
         iconURL: 'https://github.com/Gandi-IDE/custom-extension/blob/main/extensions/QuakeStudio/assets/banner.png?raw=true',
@@ -6841,8 +6841,8 @@ const menuItems = [
         description: 'Enables real-time speech-to-text conversion.',
         featured: true
 	},
-    {
-        name: 'HTML',
+    {    // cyserexthub
+        name: 'HTML (cyscrexthub)',
         extensionId: 'https://rw-extensions.pages.dev/cy-scr-ext-hub/extend/files/ext_1784261581575_65pi4lbto_HTML.js',
         iconURL: 'https://rw-extensions.pages.dev/cy-scr-ext-hub/extend/covers/cover_1786614031560_0khewp.png',
         description: 'Powerful HTML tools',
@@ -7512,7 +7512,7 @@ const menuItems = [
         tags: ['cyscrexthub'],
         extDeveloper: 'Bluest_iloveblue5715'
 	},
-    {
+    {    // Aftercode
         name: 'Async Await',
         extensionId: 'https://aftercode-official.github.io/Aftercode-extensions/ezx6t/sibuext.js',
         iconURL: 'https://avatars.githubusercontent.com/u/319112398?s=200&v=4',
@@ -7655,7 +7655,7 @@ const menuItems = [
         tags: ['ac'],
         extDeveloper: 'Cunken'
 	},
-    {
+    {    // crispstrobe
         name: 'LEGO EV3Dev Python',
         extensionId: 'https://crispstrobe.github.io/extensions/CrispStrobe/ev3dev_py_transpile.js',
         iconURL: 'https://crispstrobe.github.io/extensions/images/CrispStrobe/ev3dev_py_transpile.svg',
@@ -7996,7 +7996,7 @@ const menuItems = [
         tags: ['crispstrobe'],
         extDeveloper: 'Microsoft Corporation, CrispStrobe
 	},
-    {
+    {   // turbo ide
         name: (
             <FormattedMessage
                 defaultMessage="DANV Cloud DB"
@@ -8101,7 +8101,7 @@ const menuItems = [
         tags: ['othermods'],
         featured: true	
 	},
-	{
+	{    // turbowarp plus 
         name: 'TurboWarp Title Menu',
         extensionId: 'https://raw.githubusercontent.com/kubohiroya/turbowarp-title-menu/refs/heads/main/dist/turbowarp-title-menu.js',
         iconURL: defaultExtensionIcon,
@@ -8541,7 +8541,7 @@ const menuItems = [
         tags: ['uncategorized'],
         extDeveloper: 'Hiroya Kubo.'
 	},
-    {
+    {     // Lemon
         name: 'SQLSnap! Fileshare',
         extensionId: 'https://bludisanlemon.github.io/lemons-gallery/extensions/Bitter_130/SQLSnapFileshare.js',
         iconURL: 'https://bludisanlemon.github.io/lemons-gallery/images/Bitter_130/SQLSnapFileshare.png',
@@ -8640,7 +8640,7 @@ const menuItems = [
         tags: ['Lemons Gallery'],
         extDeveloper: 'BludIsAnLemon, Mistium, 0znzw.'
 	},
-    {
+    {    // axolay
         name: 'HTML',
         extensionId: 'https://greedyallay.github.io/extensions/resources/extensions/html.js',
         iconURL: 'https://greedyallay.github.io/extensions/resources/html.png',
@@ -8694,7 +8694,7 @@ const menuItems = [
         featured: true,
         tags: ['allay']
 	},
-	{
+	{    // gvdvdxxmod
 		name: 'HTML5 Elements',
         extensionId: 'html5',
 		insetIconURL: gm2HTML5Small,
@@ -8826,7 +8826,7 @@ const menuItems = [
         tags: ['gvbvdxxmod'],
         credits: 'Gvbvdxx'
 	},
-	{
+	{    // others
         name: 'App Utilities',
         extensionId: 'appmaker',
         iconURL: appMakerIconURL,
@@ -10745,7 +10745,7 @@ const menuItems = [
         description: 'Manage your extensions.',
         tags: ['othermods', 'library'],
         featured: true
-		    },
+	},
 	{
         name: 'PotentiaMod Extension Gallery',
         href: 'https://potentiamod.github.io/pot-extensions/',
