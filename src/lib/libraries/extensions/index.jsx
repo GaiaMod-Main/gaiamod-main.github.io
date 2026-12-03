@@ -10681,7 +10681,7 @@ const menuItems = [
         featured: true
 	},
 	{
-		name: 'Almeja\'s Extension Gallery,
+		name: 'Almeja\'s Extension Gallery',
         href: 'https://alejo14.vercel.app/extensions.html',
         extensionId: 'almegaExtensionLibrary',
         iconURL: AlmejaExtensionGalleryicon,
@@ -10900,11 +10900,11 @@ const menuItems = [
         description: 'Browse and load extensions made for CattyMod.',
 		insetIconURL: cattymodInsetIcon,
 	    customInsetColor: '#4197FF',
-        credits: 'cattymod,
+        credits: 'cattymod',
         tags: ['library', 'cattymod'],
         featured: true
     },
-    {
+    {    // Extension creators
         name: 'KittenBot Extension Maker',
         href: 'https://kittenbot.github.io/scratch3-extension/',
         extensionId: 'special_kittenBotExtensionMaker',
