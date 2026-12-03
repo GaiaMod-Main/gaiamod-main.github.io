@@ -747,7 +747,18 @@ const menuItems = [
         ),
         featured: true
 	},
-    {
+    {    // Neublamod
+        name: 'Vercel Api',
+        extensionId: 'nb-vercelapi',
+        iconURL: 'vercelapiicon',
+        description: 'Vercel api extension.',
+        customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+        featured: true,
+        tags: ['neublamod'],
+        extDeveloper: 'Neublamod'
+	},
+    {    //potentiamod 
         name: 'PotentiaMod Stuff',
         extensionId: 'https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTStuff.js',
         iconURL: 'https://potentiamod.github.io/pot-extensions/images/GaiaWindWave90/POTStuff.svg',
