@@ -100,6 +100,7 @@ const isTrustedExtensionOrigin = url => (
     url.startsWith('https://github.com/The-ArkIDE-Project/ArkIDE-ExtensionGallery/blob/main/static/extensions/Ark/') ||
     url.startsWith('https://github.com/The-ArkIDE-Project/ArkIDE-ExtensionGallery/blob/main/static/extensions/Askyy') ||
 	url.startsWith('https://raw.githubusercontent.com/kylekidscode') ||
+	url.startsWith('https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/') ||
 	url.startsWith('https://ziplox.neocities.org/extensions/') ||
 	url.startsWith('https://alejo14.vercel.app/extensions.html') ||
 	url.startsWith('https://skybuilder-extensions.vercel.app/') ||
