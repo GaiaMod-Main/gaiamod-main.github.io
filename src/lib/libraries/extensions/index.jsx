@@ -237,6 +237,7 @@ import cattymodextgalleryIcon from './Cattymod/CattyModExtGallery.svg';
 
 // Gandi ide
 import ScratchHubIcon from './Extensionsandthumbnails/Scratchhub.png';
+import ThreeIcon from './gandi-ide/Three.png';
 
 //champierre
 import chatgpt2scratchIconURL from './chatgpt2scratch/chatgpt2scratch.png';
@@ -5183,7 +5184,7 @@ const menuItems = [
         iconURL: 'https://raw.githubusercontent.com/Mistium/extensions.mistium/main/images/Canvas.png',
         tags: ['mistwarp'],
         insetIconURL: mistwarpIcon,
-       customInsetColor: '#D399E5',
+        customInsetColor: '#D399E5',
         description: 'Create and manipulate canvases with this extension.',
         featured: true
     },
@@ -6668,6 +6669,17 @@ const menuItems = [
 		insetIconURL: ccwIcon,
         customInsetColor: '#1C1B25',
         description: 'Allow you to interact with ScratchDB API to get users and projects data!',
+        featured: true
+	},
+	{
+        name: 'Three',
+        extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Gandi%20ide/ScratchHub/Scratchhub.js',
+        iconURL: ThreeIcon,
+        credits: 'Dave Cleve',
+        tags: ['gandiide', 'programminglanguage'],
+		insetIconURL: ccwIcon,
+        customInsetColor: '#1C1B25',
+        description: 'Never considered to be such realistic',
         featured: true
     },
 	{
