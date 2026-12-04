@@ -230,6 +230,32 @@ body[coloraccent="Pink"] {
     --menu-bar-background-image: none;
 }
 
+body[coloraccent="Hot Pink"] {
+    --motion-primary: #FF269A;
+    --motion-tertiary: #E60D8C;
+    --motion-transparent: #FF269Ae6;
+	--motion-light-transparent: #FF4DC126;
+
+    --paint-motion-primary: #FF269A;
+    --paint-motion-tertiary: #E60D8C;
+    --paint-motion-transparent: #FF269Ae6;
+
+    --motion-primary-dark: hsla(330, 68%, 57%, 1);
+    --motion-dark-transparent: hsla(330, 68%, 57%, 0.5);
+
+    --extensions-primary: hsla(315, 85%, 65%, 1);
+    --extensions-tertiary: hsla(315; 85%; 57%; 1);
+    --extensions-transparent: hsla(315; 85%; 65%; 0.43);
+    --extensions-light: hsla(315; 57%; 85%; 1);
+    
+    --drop-highlight: #FF8ADC;
+
+    --menu-bar-background: var(--motion-primary);
+    --menu-bar-background-dark: var(--motion-primary-dark);
+
+    --menu-bar-background-image: none;
+}
+
 body[coloraccent="Serene Blue"] {
     --motion-primary: hsla(261, 100%, 50%, 1);
     --motion-tertiary: hsla(261, 100%, 39%, 1);
@@ -472,6 +498,32 @@ body[coloraccent="Aurora"] {
     --menu-bar-background-dark: var(--motion-primary-dark);
 
     --menu-bar-background-image: linear-gradient(90deg, oklab(0.65 -0.12 0.10 / 0.8) 0%, oklab(0.70 -0.10 0.05 / 0.8) 20%, oklab(0.65 -0.08 -0.05 / 0.8) 40%, oklab(0.60 -0.06 -0.10 / 0.8) 60%, oklab(0.55 0.02 -0.12 / 0.8) 80%, oklab(0.60 0.08 -0.08 / 0.8) 100%);
+}
+
+body[coloraccent="VaporWave"] {
+    --motion-primary: #ff71ce;
+    --motion-primary-transparent: #ff71cee6;
+    --motion-tertiary: #d94fae;
+	--motion-light-transparent: #FFA6E026;
+
+    --paint-motion-primary: #ff71ce;
+    --paint-motion-tertiary: #d94fae;
+    --paint-motion-transparent: #ff71cee6;
+
+    --motion-primary-dark: hsla(320; 100%; 62%; 1);
+    --motion-dark-transparent: hsla(320; 100%; 62%; 0.5);
+
+    --extensions-primary: hsla(271; 100%; 70%; 1);
+    --extensions-tertiary: hsla(193; 99%; 50%; 1);
+    --extensions-transparent: hsla(271; 100%; 70%; 0.35);
+    --extensions-light: hsla(193; 99%; 85%; 1);
+
+    --drop-highlight: #01cdfe;
+
+    --menu-bar-background: var(--motion-primary);
+    --menu-bar-background-dark: var(--motion-primary-dark);
+
+    --menu-bar-background-image: linear-gradient(90deg, rgba(255; 113; 206; 0.75) 0%, rgba(185; 103; 255; 0.75) 35%, rgba(1; 205; 254; 0.75) 70%, rgba(5; 255; 161; 0.75) 100%);
 }
 
 body[coloraccent="Mint"] {

@@ -17,6 +17,7 @@ import {
 	ACCENT_SCRATCH,
 	ACCENT_MAGENTA,
 	ACCENT_PINK,
+	ACCENT_HOTPINK,
 	ACCENT_SERENEBLUE,
 	ACCENT_PALEPURPLE,
 	ACCENT_GOLD,
@@ -28,6 +29,7 @@ import {
 	ACCENT_COSMIC,
 	ACCENT_AURORA,
 	ACCENT_MINT,
+	ACCENT_VAPORWAVE,
 	ACCENT_CHERRY,
 	Theme
 } from '../../lib/themes/index.js';
@@ -84,6 +86,11 @@ const options = defineMessages({
         description: 'Name of the pink color scheme.',
         id: 'gm.accent.pink'
     },
+	[ACCENT_HOTPINK]: {
+        defaultMessage: 'Hot Pink',
+        description: 'Name of thehot pink color scheme.',
+        id: 'gm.accent.hotpink'
+    },
     [ACCENT_SERENEBLUE]: {
         defaultMessage: 'Serene Blue',
         description: 'Name of the indigoish blue color scheme. Matches Ark IDE\'s colors.',
@@ -133,6 +140,11 @@ const options = defineMessages({
         defaultMessage: 'Mint',
         description: 'Mint color scheme.',
         id: 'tw.accent.mint'
+    },
+	[ACCENT_VAPORWAVE]: {
+        defaultMessage: 'VaporWave',
+        description: 'VaporWave color scheme.',
+        id: 'tw.accent.vaporwave'
     },
     [ACCENT_CHERRY]: {
         defaultMessage: 'Cherry',

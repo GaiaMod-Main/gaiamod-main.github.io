@@ -19,6 +19,7 @@ const ACCENT_BLUE = 'Blue';
 const ACCENT_SCRATCH = 'Scratch';
 const ACCENT_MAGENTA = 'Magenta';
 const ACCENT_PINK = 'Pink';
+const ACCENT_HOTPINK = 'Hot Pink';
 const ACCENT_SERENEBLUE = 'Serene Blue';
 const ACCENT_PALEPURPLE = 'Gray Purple';
 const ACCENT_GOLD = 'Gold';
@@ -30,6 +31,7 @@ const ACCENT_NEBULA = 'Nebula';
 const ACCENT_COSMIC = 'Cosmic';
 const ACCENT_AURORA = 'Aurora';
 const ACCENT_MINT = 'Mint';
+const ACCENT_VAPORWAVE = 'VaporWave';
 const ACCENT_CHERRY = 'Cherry';
 const ACCENT_MAP = {
     [ACCENT_GAIABLUE]: accentGaia,
@@ -48,6 +50,9 @@ const ACCENT_MAP = {
     },
     [ACCENT_PINK]: {
         'motion-primary': 'hsla(325, 60%, 60%, 1)'
+    },
+	[ACCENT_HOTPINK]: {
+        'motion-primary': 'FF269A'
     },
     [ACCENT_SERENEBLUE]: {
         'motion-primary': 'hsla(261, 100%, 50%, 1)'
@@ -81,6 +86,9 @@ const ACCENT_MAP = {
     },
     [ACCENT_MINT]: {
         'motion-primary': 'oklab(0.78 -0.12 0.08)'
+    },
+	[ACCENT_VAPORWAVE]: {
+        'motion-primary': '#ff71ce'
     },
     [ACCENT_CHERRY]: {
         'motion-primary': 'oklab(0.70 0.18 0.08)'
@@ -145,6 +153,7 @@ export {
     ACCENT_SCRATCH,
     ACCENT_MAGENTA,
     ACCENT_PINK,
+    ACCENT_HOTPINK,
     ACCENT_SERENEBLUE,
     ACCENT_PALEPURPLE,
     ACCENT_GOLD,
@@ -157,6 +166,7 @@ export {
     ACCENT_COSMIC,
     ACCENT_AURORA,
     ACCENT_MINT,
+    ACCENT_VAPORWAVE,
     ACCENT_CHERRY,
     ACCENT_MAP,
 	

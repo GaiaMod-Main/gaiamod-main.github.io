@@ -104,6 +104,11 @@ a {
 [extratheme="AMOLED"] .container {
     background-color: #000 !important;
 }
+
+[extratheme="high-contrast"] .container {
+    background-color: #000 !important;
+}
+
 [theme="dark"] .player-only {
     color: #ddd;
 }

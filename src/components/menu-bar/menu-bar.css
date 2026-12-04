@@ -36,7 +36,11 @@
 }
 
 [extratheme="AMOLED"] .menu-bar {
-    background-color: #101010 !important;
+    background-color: $menu-bar-background-dark;
+}
+
+[extratheme="high-contrast"] .menu-bar {
+    background-color: #000000 !important;
 }
 
 .main-menu {
