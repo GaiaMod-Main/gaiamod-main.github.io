@@ -113,6 +113,8 @@ const isTrustedExtensionOrigin = url => (
 	url.startsWith('https://bludisanlemon.github.io/lemons-gallery/') ||
 	url.startsWith('https://wyatt22.neocities.org/MENUEXTENSIONS') ||
 	url.startsWith('https://justblox1530.neocities.org/extensions/') ||
+	url.startsWith('https://picreatoragain.github.io/piextensions.github.io/') ||
+	url.startsWith('https://epic-extension-gallery.github.io/') ||
    
     
 
