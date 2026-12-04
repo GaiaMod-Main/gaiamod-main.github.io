@@ -107,6 +107,7 @@ const isTrustedExtensionOrigin = url => (
 	url.startsWith('https://potentiamod.github.io/extensions/') ||
 	url.startsWith('https://gaiawindwave90.github.io/VM-to-JS-Extensions/?originSpecial=false') ||
 	url.startsWith('https://gaiawindwave90.github.io/VM-to-JS-Extensions/?originSpecial=true') ||
+	url.startsWith('https://tringlyman.github.io/Scratch-Extensions/') ||
    
     
 
