@@ -720,8 +720,8 @@ const menuItems = [
 	  name: 'Camera',
       description: 'Use Cameras to move the visible part of the Stage',
       credits: 'SharkPool',
-      extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Camera.js',
-      iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/Camera.svg',
+      extensionId: 'https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Camera.js',
+      iconURL: 'https://sharkpool-sp.github.io/SharkPools-Extensions/extension-thumbs/Camera.svg',
       tags: ['sharkpool'],
 	  featured: true,
 	  credits: 'SharkPool'
@@ -750,7 +750,7 @@ const menuItems = [
     },
     {
         name: 'Files',
-        extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Files-Expanded.js',
+        extensionId: 'https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Files-Expanded.js',
         extDeveloper: 'SharkPool',
         iconURL: filesExtensionIcon,
         tags: ['turbowarp', 'datamgmt'],
@@ -880,7 +880,7 @@ const menuItems = [
     },
     {
         name: 'Looks Expanded',
-        extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Looks-Expanded.js',
+        extensionId: 'https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Looks-Expanded.js',
         iconURL: sharkpoolLooksExpandedIcon,
         tags: ['penguinmod', 'categoryexpansion', 'graphics'],
         description: 'Expansion of the Looks Category.',
@@ -946,7 +946,7 @@ const menuItems = [
     },
     {
         name: 'My Blocks+',
-        extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/My-Blocks-Plus.js',
+        extensionId: 'https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/My-Blocks-Plus.js',
         iconURL: sharkpoolMBPIcon,
         tags: ['penguinmod', 'categoryexpansion'],
         description: 'Create private or global custom blocks with custom inputs, colors, and more!',
@@ -974,7 +974,7 @@ const menuItems = [
     },
     {
         name: 'Better Comments',
-        extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Better-Comments.js',
+        extensionId: 'https://sharkpool-sp.github.io/SharkPools-Extensions/extension-code/Better-Comments.js',
         iconURL: sharkpoolBCIcon,
 		insetIconURL: penguinmodIcon,
 		customInsetColor: '#00c3ff',
@@ -1923,7 +1923,7 @@ const menuItems = [
     },
 	{
         name: 'SharkPool\'s Extension Collection',
-        href: 'https://sharkpools-extensions.vercel.app/?originPM=true',
+        href: 'https://sharkpool-sp.github.io/SharkPools-Extensions/?originPM=true',
         extensionId: 'special_sharkpoolExtensionLibrary',
         iconURL: sharkpoolGalleryIcon,
         description: 'Tons of extensions created by SharkPool.\n\nClick on an extension while this menu is open to add it to your project.',
