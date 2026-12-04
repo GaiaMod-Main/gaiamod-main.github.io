@@ -78,6 +78,7 @@ const isTrustedExtensionOrigin = url => (
     url.startsWith('https://banana-mod.github.io/') ||
     url.startsWith('https://omniblocks.github.io/') ||
     url.startsWith('https://m.ccw.site/user_projects_assets/') || //Cocrea gets it!
+	url.startsWith('https://m.ccw.site') ||
     url.startsWith('https://khanning.github.io/scratch-arduino-extension/') ||
     url.startsWith('https://raw.githubusercontent.com/kokofixcomputers/scratch-extension-collection/refs/heads/main/downloads/') ||
     url.startsWith('https://bludisanlemon.github.io/lemons-gallery/extensions/Lemon/') ||
