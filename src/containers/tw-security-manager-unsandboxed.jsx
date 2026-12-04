@@ -118,6 +118,7 @@ const isTrustedExtensionOrigin = url => (
 	url.startsWith('https://tomtomproductions.neocities.org/extension_collection') ||
 	url.startsWith('https://raw.githubusercontent.com/Andreitom1/Andreitom1-s-Extension-Collection/refs/heads/main/') ||
 	url.startsWith('https://penguinmodding.github.io/') ||
+	url.startsWith('https://extensions.tutelmod.com/extensions/') ||
    
     
 
