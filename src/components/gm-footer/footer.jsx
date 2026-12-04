@@ -186,6 +186,20 @@ const Footer = () => (
                             id="tw.code"
                         />
                     </a>
+					<a href="https://gaiawindwave90.github.io/GaiaMod">
+                        <FormattedMessage
+                            defaultMessage="New Port version"
+                            description="Opens the new version page"
+                            id="tw.newport"
+                        />
+                    </a>
+					<a href="https://potentiamod.github.io/">
+                        <FormattedMessage
+                            defaultMessage="PotentiaMod"
+                            description="The link to the PotentiaMod site."
+                            id="tw.potsite"
+                        />
+                    </a>
 					<a href="https://gaiamod-main.github.io/GaiaMod-Home">
                         <FormattedMessage
                             defaultMessage="Homepage"
@@ -228,8 +242,27 @@ const Footer = () => (
 				</i>
 				</p>
 				<hr></hr>
+				<center>
+		 <p>
+        <b>
+		<a
+        href="https://potentiamod.github.io/"
+        target="_blank"
+        rel="noreferrer"
+    >
+        <img
+		   style={{textAlign: 'center'}}
+            src="https://potentiamod.github.io/images/512.png"
+            width="125"
+            height="125"
+        /> Also, check out PotentiaMod! It's better.
+    </a>
+	</b>
+	</p>
+	</center>
+				<hr></hr>
             <p className={styles.info}>
-                Version: 15.8 | <a
+                <a
                     onClick={eraseData}
                     style={{color: 'red'}}
                 >Erase data</a>
