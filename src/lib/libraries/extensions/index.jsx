@@ -765,7 +765,7 @@ const menuItems = [
 	},
 	{   name: 'Color Plus',
 	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Colorplus/colorplus.js',
-	    iconURL: require('../Neublamod/Colorplus.svg'),
+	    iconURL: require('../Extension images/Colorplus.svg'),
 		description: 'Expansion to the Colors extension by jwklong from PenguinMod.',
 	    customInsetColor: '#330044',
         insetIconURL: neublamodicon,
