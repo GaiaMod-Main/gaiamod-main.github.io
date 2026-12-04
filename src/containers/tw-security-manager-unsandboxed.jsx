@@ -111,6 +111,8 @@ const isTrustedExtensionOrigin = url => (
 	url.startsWith('https://p7scratchextensions.pages.dev/') ||
 	url.startsWith('https://cst1229.eu.org/extensions') ||
 	url.startsWith('https://bludisanlemon.github.io/lemons-gallery/') ||
+	url.startsWith('https://wyatt22.neocities.org/MENUEXTENSIONS') ||
+	url.startsWith('https://justblox1530.neocities.org/extensions/') ||
    
     
 
