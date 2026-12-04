@@ -10667,7 +10667,7 @@ const menuItems = [
         iconURL: defaultExtensionIcon,
         description: 'see all of electricprogramming\'s Extensions. Opens in a new tab.',
         credits: 'electricprogramming',
-        tags: ['library', 'othermods],
+        tags: ['library', 'othermods'],
         featured: true
     },
     {
@@ -10743,6 +10743,15 @@ const menuItems = [
         href: 'https://extensions.espressoblocks.com',
         extensionId: 'special_espressoExtensionHub',
         description: 'Manage your extensions.',
+        tags: ['othermods', 'library'],
+        featured: true
+	},
+    {
+        name: 'Survs Gallery',
+        iconURL: defaultExtensionIcon,
+        href: 'https://web.archive.org/web/20240115232913/https://surv.is-a.dev/survs-gallery/',
+        extensionId: 'surfextensiongallery',
+        description: 'See all of Surv\'s extensions, even user-submitted. Opens in a new tab.',
         tags: ['othermods', 'library'],
         featured: true
 	},
