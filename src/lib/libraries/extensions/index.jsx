@@ -448,7 +448,6 @@ import webcamThumb from './gaiamod/WebCamThumb.png';
 import chatNioThumb from './gaiamod/ChatNio.png';
 import scratchUtilitiesIcon from './gaiamod/ScratchUtilities.png';
 import turboWeatherIcon from './gaiamod/TurboWeather.png';
-import wonderBlocksIcon from './gaiamod/WonderBlocks.png';
 import catWithDonut from './gaiamod/DingDongDitch.svg';
 
 import ampmodgalleryThumb from './gaiamod/AmpMod.svg';
@@ -730,8 +729,9 @@ const menuItems = [
 	{
         name: 'Wonder Blocks',
         extensionId: 'wonderblocks',
-        iconURL: wonderBlocksIcon,
-		insetIconURL: gaiamodIcon,
+        iconURL: require('../extensions/gaiamod/WonderBlocks.png'),
+	    insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
+		customInsetColor: '#2D2DD2',
         tags: ['gaiamod'],
         description: 'Some mysterious blocks.',
         credits: 'GaiaWindWave90 with some blocks from other users.',
@@ -741,8 +741,8 @@ const menuItems = [
 	 {
         name: 'App Utilities',
         extensionId: 'appmaker',
-        iconURL: appMakerIconURL,
-		insetIconURL: appMakerInsetIconURL,
+        iconURL: require('../extensions/librekitten/appmaker/appmaker.svg'),
+	    insetIconURL: require('../extensions/librekitten/appmaker/software-small.svg'),
         credits: 'LibreKitten',
         tags: ['othermods'],
         description: 'Develop apps in GaiaMod.',
@@ -771,8 +771,8 @@ const menuItems = [
         name: 'Smart Lumies',
         extensionId: 'smartLumies',
         collaborator: 'PlusPlus',
-        iconURL: smartLumiesIconURL,
-        insetIconURL: smartLumiesInsetIconURL,
+        iconURL: require('../extensions/smart-lumies/smart-lumies.png'),
+	    insetIconURL: require('../extensions/smart-lumies/smart-lumies-small.svg'),
         description: 'Have fun with Smart Lumies Cube in GaiaMod!',
 		tags: ['othermods', 'iot'],
         featured: true,
@@ -826,11 +826,21 @@ const menuItems = [
         featured: true
     },
 	{
+        name: 'Screenshot',
+        extensionId: 'https://capivaramod.github.io/extensions/capivaramod/capturadetela.js',
+        iconURL: 'https://capivaramod.github.io/extensions/images/capivaramod/capturadetela.png',
+        credits: 'CapybaraMod',
+        tags: ['othermods'],
+        description: 'Adds new blocks to take screenshots of the stage.',
+        featured: true
+    },
+	{
         name: 'Gaia Utilities',
         extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GaiaBlocks.js',
         credits: 'GaiaWindWave90 with some blocks from other users.',
         iconURL: 'https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GaiaBlocks.svg',
-		insetIconURL: gaiamodIcon,
+		insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
+        customInsetColor: '#2D2DD2',
         tags: ['gaiamod', 'ai'],
 		gaiaModRequired: true,
         description: 'Wonderful utility blocks!',
@@ -840,7 +850,8 @@ const menuItems = [
         name: 'Prompts',
         extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GTPPrompts.js',
         iconURL: 'https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GTPPrompts.png',
-		insetIconURL: gaiamodIcon,
+		insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
+        customInsetColor: '#2D2DD2',
         extDeveloper: 'GaiaWindWave90',
         tags: ['gaiamod', 'ai'],
 		gaiaModRequired: true,
@@ -901,10 +912,20 @@ const menuItems = [
         featured: true
     },
 	{
+        name: 'Applele Gemini',
+        extensionId: 'https://dimixixixiixix.github.io/Applele-extensions-idk-/Extensions/Gemini.js',
+        iconURL: 'https://dimixixixiixix.github.io/Applele-extensions-idk-/banners/Gemini.png',
+        credits: 'Dimix',
+        tags: ['othermods', 'ai'],
+        description: 'Talk with AI using blocks!',
+        featured: true
+    },
+	{
         name: 'GaiaGPT',
         extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/GaiaGPT.js',
         iconURL: 'https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GaiaGPT.png',
-		insetIconURL: gaiamodIcon,
+		insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
+        customInsetColor: '#2D2DD2',
         tags: ['gaiamod', 'ai'],
 		gaiaModRequired: true,
         description: 'A GaiaMod modification of Pang AI with more prompts.',
@@ -919,6 +940,15 @@ const menuItems = [
         tags: ['penguinmod', 'categoryexpansion'],
         description: 'Create private or global custom blocks with custom inputs, colors, and more!',
         extDeveloper: 'SharkPool, CST1229, 0znzw',
+        featured: true
+    },
+	{
+        name: 'ExtAxle',
+        extensionId: 'https://aftercode-official.github.io/Aftercode-extensions/katboizz/Extension-builder.js',
+        iconURL: 'https://aftercode-official.github.io/Aftercode-extensions/images/katboizz/Extension-builder.svg',
+        credits: 'katboizz',
+        tags: ['othermods'],
+        description: 'Build and dynamically load JavaScript extensions into Scratch/TurboWarp visually.',
         featured: true
     },
 	{
@@ -941,10 +971,20 @@ const menuItems = [
         featured: true
     },
 	{
+        name: 'Modals',
+        extensionId: 'https://cattymod.app/extensions/modals.js',
+        iconURL: 'https://cattymod.app/extensions/modals.svg',
+        tags: ['othermods'],
+        description: 'Create Scratch 3 style popup windows, embeds, and interactive prompts.',
+        extDeveloper: 'Noahscratch493',
+        featured: true
+    },
+	{
         name: 'Webcam Recorder',
         extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/Webcamrecorder.js',
         iconURL: 'https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/Webcamrecorder.png',
-		insetIconURL: gaiamodIcon,
+		insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
+        customInsetColor: '#2D2DD2',
         credits: '-SIPC-, with modifications by GaiaWindWave90',
         tags: ['gaiamod'],
 		gaiaModRequired: true,
@@ -969,6 +1009,15 @@ const menuItems = [
         tags: ['othermods'],
 		insetIconURL: ccwIcon,
         description: 'Manages extensions.',
+        featured: true
+    },
+	{
+        name: 'I\'m Not a Robot',
+        extensionId: 'https://cattymod.app/extensions/captcha.js',
+        iconURL: 'https://cattymod.app/extensions/captcha.svg',
+        tags: ['othermods'],
+        description: 'Use Captcha tests, powered by hCaptcha!',
+        extDeveloper: 'Noahscratch493',
         featured: true
     },
     {
@@ -1025,6 +1074,15 @@ const menuItems = [
 	  featured: true
     },
 	{
+        name: 'DangoAI',
+        extensionId: 'https://cattymod.app/extensions/dangoai.js',
+        iconURL: 'https://cattymod.app/extensions/dangoai.svg',
+        tags: ['othermods', 'ai'],
+        description: 'Add AI Chatbots to your CattyMod Projects!',
+        extDeveloper: 'Noahscratch493',
+        featured: true
+    },
+	{
         name: 'Ada Browser',
         tags: ['othermods'],
         extensionId: 'adabrowser',
@@ -1038,7 +1096,8 @@ const menuItems = [
             name: 'Penguin Attack!',
             extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/PenguinAttack.js',
             iconURL: 'https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/PenguinAttack.png',
-    		insetIconURL: gaiamodIcon,
+		    insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
+            customInsetColor: '#2D2DD2',
             tags: ['gaiamod', 'jokes'],
 			gaiaModRequired: true,
             internetConnectionRequired: true,
@@ -1093,7 +1152,8 @@ const menuItems = [
         name: 'Spinach Facts',
         extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/SpinachFacts.js',
         iconURL: 'https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/SpinachFacts.png',
-		insetIconURL: gaiamodIcon,
+		insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
+        customInsetColor: '#2D2DD2',
         credits: 'GaiaWindWave90 with some blocks from other users.',
         tags: ['gaiamod', 'jokes'],
 		gaiaModRequired: true,
@@ -1722,6 +1782,16 @@ const menuItems = [
         iconURL: kittenbotThumb,
         description: 'Create extensions with KittenBot!',
         tags: ['othermods', 'builders', 'extcreate'],
+        featured: true
+    },
+	{
+        name: 'GaiaBuilder',
+        href: 'https://gaiawindwave90.github.io/GaiaBuilder/',
+        extensionId: 'special_GaiaBuilder',
+        iconURL: require('../extensions/gaiamod/GaiaBuilder.png'),
+        description: 'Make your own extensions with ease.',
+        credits: 'GaiaWinsWave90',
+        tags: ['gaiamod', 'builders', 'extcreate'],
         featured: true
     },
 	{

@@ -1,6 +1,0 @@
-allowBuilds:
-  chromedriver: true
-  core-js: true
-  fsevents: true
-  protobufjs: true
-blockExoticSubdeps: false
