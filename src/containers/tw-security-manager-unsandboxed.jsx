@@ -120,6 +120,16 @@ const isTrustedExtensionOrigin = url => (
 	url.startsWith('https://penguinmodding.github.io/') ||
 	url.startsWith('https://raw.githubusercontent.com/PenguinModding/PenguinModding.github.io/') ||
 	url.startsWith('https://extensions.tutelmod.com/extensions/') ||
+	url.startsWith('https://coniblocks.github.io') ||
+	url.startsWith('https://crispstrobe.github.io/extensions/') ||
+	url.startsWith('https://raw.githubusercontent.com/Turbo-IDE/') ||
+	url.startsWith('https://aftercode-official.github.io/Aftercode-extensions/') ||
+	url.startsWith('https://capivaramod.github.io/') ||
+	url.startsWith('https://dimka-10.github.io/') ||
+	url.startsWith('https://raw.githubusercontent.com/kubohiroya/') ||
+	url.startsWith('https://turbowarp-extensions.pages.dev') ||
+	url.startsWith('https://raw.githubusercontent.com/the-can-of-soup/') ||
+	url.startsWith('https://raw.githubusercontent.com/bahr-projects/bahr-projects.github.io/') ||
    
     
 
