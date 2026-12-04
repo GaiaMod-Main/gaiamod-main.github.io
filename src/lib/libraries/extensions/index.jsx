@@ -763,7 +763,6 @@ const menuItems = [
         iconURL: 'https://m.ccw.site/works-covers/50973288-24ef-4017-b0c4-44541deac7ad.PNG',
         credits: 'Lumi',
         tags: ['othermods'],
-		insetIconURL: ccwIcon,
         description: 'Opens a Miku link.',
         featured: true
     },
@@ -965,6 +964,8 @@ const menuItems = [
         name: 'Better Comments',
         extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Better-Comments.js',
         iconURL: sharkpoolBCIcon,
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         tags: ['penguinmod', 'categoryexpansion'],
         description: 'Better Comments with Customization and Markdown support',
         extDeveloper: 'SharkPool',
@@ -996,6 +997,8 @@ const menuItems = [
         name: 'Custom Styles',
         extensionId: 'shovelcss',
         iconURL: theshovelCustomStylesIcon,
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         tags: ['penguinmod', 'graphics'],
         description: 'Customize the appearance of variable monitors and prompts in your project.',
         extDeveloper: 'TheShovel',
@@ -1007,7 +1010,6 @@ const menuItems = [
         iconURL: 'https://m.ccw.site/works-covers/d117e69e-dad0-4390-b86c-0056a4992836.png',
         credits: 'Unknown',
         tags: ['othermods'],
-		insetIconURL: ccwIcon,
         description: 'Manages extensions.',
         featured: true
     },
@@ -1026,8 +1028,9 @@ const menuItems = [
       description: 'Apply visual effects to the entire stage.',
       iconURL: 'https://extensions.turbowarp.org/images/TheShovel/CanvasEffects.svg',
       credits: 'TheShovel and SharkPool',
-	  tags: ['turbowarp'],
+	  tags: ['tw', 'turbowarp'],
       insetIconURL: turbowarpIcon,
+      customInsetColor: '#ff4d4d',
 	  featured: true
     },
 	{
@@ -1110,6 +1113,8 @@ const menuItems = [
         extensionId: 'jgRuntime',
         tags: ['penguinmod'],
         iconURL: jgRuntimeExtensionIcon,
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         description: 'Blocks for updating Scratch objects like the stage and sprites.',
         credits: 'TheShovel, showierdata9978, SharkPool',
         featured: true
@@ -1144,6 +1149,8 @@ const menuItems = [
         extensionId: 'https://extensions.penguinmod.com/extensions/SharkPool/Font-Manager.js',
         iconURL: spFontManagerIcon,
         tags: ['penguinmod', 'graphics'],
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         description: 'Manage, create, and delete fonts.',
         credits: 'SharkPool, Ashimee',
         featured: true
@@ -1200,6 +1207,8 @@ const menuItems = [
         extensionId: 'https://extensions.penguinmod.com/extensions/SammerLOL/pangapi.js',
         iconURL: 'https://extensions.penguinmod.com/images/SammerLOL/pangapi.avif',
         tags: ['penguinmod'],
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         description: 'Fetch information from the PenguinMod API.',
         extDeveloper: 'oc9x97, Ianyourgod',
         featured: true
@@ -1239,14 +1248,30 @@ const menuItems = [
         name: 'Prism',
         extensionId: 'jgPrism',
         tags: ['penguinmod', 'datamgmt'],
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         iconURL: jgPrismExtensionIcon,
         description: 'Blocks for specific use-cases or major convenience.',
         featured: true
     },
+	{
+            name: 'Ding Dong Ditch',
+            extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/DingDongDitch.js',
+            iconURL: 'https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/DingDongDitch.svg',
+            description: 'Some extension that I did for fun.',
+			tags: ['gaiamod', 'jokes'],
+            insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
+		    customInsetColor: '#2D2DD2',
+		    gaiaModRequired: true,
+            credits: 'GaiaWindWave90 with some blocks from other users.',
+            featured: true
+        },
     {
         name: 'Color Picker',
         extensionId: 'shovelColorPicker',
         iconURL: theshovelColorPickerIcon,
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         tags: ['penguinmod'],
         description: 'Allow the user to choose a color using the built-in color picker, so you don\'t need to make your own.',
         extDeveloper: 'TheShovel',
@@ -1412,6 +1437,8 @@ const menuItems = [
         name: 'Scratch Authentication',
         extensionId: 'jgScratchAuthenticate',
         iconURL: jgScratchAuthExtensionIcon,
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         tags: ['penguinmod'],
         description: "Interact with Scratch Authentication to prove the player is a real scratch user.",
         featured: true
@@ -1420,16 +1447,30 @@ const menuItems = [
         name: 'JavaScript',
         extensionId: 'SPjavascriptV2',
         iconURL: jgJavascriptExtensionIcon,
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         tags: ['penguinmod', 'programminglanguage'],
         description: 'Run your own custom code written in JavaScript!',
         featured: true
     },
-	
+	{
+            name: 'Pony Spawner',
+            extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/PonySpawner.js',
+            iconURL: 'https://preview.redd.it/hot-take-as-much-as-i-love-mlp-fim-i-think-the-root-of-all-v0-y1j8qxt9yx681.jpg?width=640&crop=smart&auto=webp&s=11c28c7269ad61287050bddb3059abf1d95129c8',
+            description: 'Spawn characters from MLP:FIM on GaiaMod.',
+			insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
+		    customInsetColor: '#2D2DD2',
+			tags: ['gaiamod'],
+            credits: 'GaiaWindWave90',
+            featured: true
+        },
     {
         name: 'XML',
         extensionId: 'jwXML',
         iconURL: jwXMLExtensionIcon,
         tags: ['penguinmod', 'datamgmt'],
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         description: 'Creating, parsing and modifying XML data.',
         extDeveloper: 'jwklong',
         featured: true
@@ -1438,6 +1479,8 @@ const menuItems = [
         name: 'Color',
         extensionId: 'jwColor',
         iconURL: jwColorExtensionThumb,
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         tags: ['penguinmod', 'graphics'],
         description: 'Utilities for anything involving colors.',
         extDeveloper: 'jwklong',
@@ -1447,6 +1490,8 @@ const menuItems = [
         name: 'Lambda',
         extensionId: 'jwLambda',
         iconURL: jwLambdaExtensionThumb,
+		insetIconURL: penguinmodIcon,
+		customInsetColor: '#00c3ff',
         tags: ['penguinmod'],
         description: 'Create anonymous functions with arguments and execute them.',
         extDeveloper: 'jwklong',
@@ -1789,8 +1834,7 @@ const menuItems = [
         href: 'https://gaiawindwave90.github.io/GaiaBuilder/',
         extensionId: 'special_GaiaBuilder',
         iconURL: require('../extensions/gaiamod/GaiaBuilder.png'),
-        description: 'Make your own extensions with ease.',
-        credits: 'GaiaWinsWave90',
+        description: 'Make your own extensions with ease! Based on CapivaraMod Builder.',
         tags: ['gaiamod', 'builders', 'extcreate'],
         featured: true
     },
@@ -1836,28 +1880,6 @@ Secret extensions that only showed up when a certain password is entered as url 
 */
 if (IsSecretExt) {
 const hiddenExt = [
-         {
-            name: 'Ding Dong Ditch',
-            extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/DingDongDitch.js',
-            iconURL: 'https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/DingDongDitch.svg',
-            description: 'Some extension that I did for fun.',
-			tags: ['special', 'gaiamod', 'jokes'],
-            insetIconURL: gaiamodIcon,
-		    gaiaModRequired: true,
-            credits: 'GaiaWindWave90 with some blocks from other users.',
-            featured: true
-        },
-
-		{
-            name: 'Pony Spawner',
-            extensionId: 'https://gaiawindwave90.github.io/gm-extensions/GaiaWindWave90/PonySpawner.js',
-            iconURL: 'https://preview.redd.it/hot-take-as-much-as-i-love-mlp-fim-i-think-the-root-of-all-v0-y1j8qxt9yx681.jpg?width=640&crop=smart&auto=webp&s=11c28c7269ad61287050bddb3059abf1d95129c8',
-            description: 'Spawn characters from MLP:FIM on GaiaMod.',
-			tags: ['special', 'gaiamod'],
-            insetIconURL: gaiamodIcon,
-            credits: 'GaiaWindWave90',
-            featured: true
-        },
 		{
         name: 'DINNYE',
         extensionId: 'dinnye',
