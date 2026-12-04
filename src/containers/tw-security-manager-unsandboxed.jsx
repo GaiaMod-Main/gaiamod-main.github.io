@@ -132,6 +132,7 @@ const isTrustedExtensionOrigin = url => (
 	url.startsWith('https://raw.githubusercontent.com/the-can-of-soup/') ||
 	url.startsWith('https://raw.githubusercontent.com/bahr-projects/bahr-projects.github.io/') ||
 	url.startsWith('https://rw-extensions.pages.dev/') ||
+	url.startsWith('https://surv.is-a.dev/survs-gallery/') ||
    
     
 
