@@ -103,6 +103,10 @@ const isTrustedExtensionOrigin = url => (
 	url.startsWith('https://alejo14.vercel.app/extensions.html') ||
 	url.startsWith('https://skybuilder-extensions.vercel.app/') ||
 	url.startsWith('https://dimixixixiixix.github.io/Applele-extensions-idk-/') ||
+	url.startsWith('https://cattymod.app/extensions/') ||
+	url.startsWith('https://potentiamod.github.io/extensions/') ||
+	url.startsWith('https://gaiawindwave90.github.io/VM-to-JS-Extensions/?originSpecial=false') ||
+	url.startsWith('https://gaiawindwave90.github.io/VM-to-JS-Extensions/?originSpecial=true') ||
    
     
 
