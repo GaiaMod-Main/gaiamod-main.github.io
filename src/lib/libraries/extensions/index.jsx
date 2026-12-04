@@ -235,6 +235,9 @@ import dangoaudioIcon from './Cattymod/none.svg';
 import captchacattymodIcon from './Cattymod/captcha.svg';
 import cattymodextgalleryIcon from './Cattymod/CattyModExtGallery.svg';
 
+// Gandi ide
+import ScratchHubIcon from './Extensionsandthumbnails/Scratchhub.png';
+
 //champierre
 import chatgpt2scratchIconURL from './chatgpt2scratch/chatgpt2scratch.png';
 import chatgpt2scratchInsetIconURL from './chatgpt2scratch/chatgpt2scratch-small.png';
@@ -6632,6 +6635,17 @@ const menuItems = [
 		insetIconURL: ccwIcon,
         customInsetColor: '#1C1B25',
         description: 'Makes pop-ups better using SweetAlert!',
+        featured: true
+	},
+	{
+        name: 'Scratch Hub',
+        extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Gandi%20ide/ScratchHub/Scratchhub.js',
+        iconURL: ScratchHubIcon,
+        credits: 'fath11',
+        tags: ['gandiide'],
+		insetIconURL: ccwIcon,
+        customInsetColor: '#1C1B25',
+        description: 'Allow you to interact with ScratchDB API to get users and projects data!',
         featured: true
     },
 	{
