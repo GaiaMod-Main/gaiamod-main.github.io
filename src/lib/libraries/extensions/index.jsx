@@ -763,7 +763,8 @@ const menuItems = [
         tags: ['neublamod'],
         extDeveloper: 'Neublamod'
 	},
-	{   name: 'Color Plus',
+	{   
+		name: 'Color Plus',
 	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Colorplus/colorplus.js',
 	    iconURL: require('../Extension images/Colorplus.svg'),
 		description: 'Expansion to the Colors extension by jwklong from PenguinMod.',
@@ -771,6 +772,17 @@ const menuItems = [
         insetIconURL: neublamodicon,
 	    featured: true,
 	    tags: ['neublamod'],
+        extDeveloper: 'Neublamod'
+	},
+	{   
+		name: "Block Shapes",
+	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Blocksandshapes/Blockshapes.js',
+	    iconURL: require('../Extension images/Blockshapes.png'),
+		description: "just shaped blocks",
+	    customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+	    featured: true,
+	    tags: ['neublamod', 'joke'],
         extDeveloper: 'Neublamod'
 	},
     {    //potentiamod 
