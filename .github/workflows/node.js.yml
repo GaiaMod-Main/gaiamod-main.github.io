@@ -1,8 +1,9 @@
+name: Build and Deploy
+
 on:
   workflow_dispatch:
-  repository_dispatch:
   push:
-    branches: ["develop"]
+    branches: [develop]
 
 permissions:
   contents: read
@@ -12,24 +13,23 @@ permissions:
 concurrency:
   group: "deploy"
   cancel-in-progress: true
-  #ci-${{ github.ref }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - name: Checkout
-      uses: actions/checkout@v3
-    - name: Setup GitHub Pages
-      id: pages
-      uses: actions/configure-pages@v1
+    - uses: actions/checkout@v4
     - name: Install Node.js
-      uses: actions/setup-node@v3
+      uses: actions/setup-node@v4
       with:
-        node-version: 16.x
-- name: Install dependencies and build site
-  run: npm ci --legacy-peer-deps && npm run build
-    - name: Upload artifact 
+        node-version: 22
+        cache: npm
+    - run: npm install --legacy-peer-deps
+    - run: npm run build
+      env:
+        NODE_ENV: production
+        ROUTING_STYLE: hash
+    - name: Upload pages artifact
       uses: actions/upload-pages-artifact@v3
       with:
         path: ./build/
