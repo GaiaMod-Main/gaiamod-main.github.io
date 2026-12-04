@@ -763,6 +763,16 @@ const menuItems = [
         tags: ['neublamod'],
         extDeveloper: 'Neublamod'
 	},
+	{   name: 'Color Plus',
+	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Colorplus/colorplus.js',
+	    iconURL: require('../Neublamod/Colorplus.svg'),
+		description: 'Expansion to the Colors extension by jwklong from PenguinMod.',
+	    customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+	    featured: true,
+	    tags: ['neublamod'],
+        extDeveloper: 'Neublamod'
+	},
     {    //potentiamod 
         name: 'PotentiaMod Stuff',
         extensionId: 'https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTStuff.js',
@@ -837,7 +847,7 @@ const menuItems = [
         customInsetColor: '#4800CC',
         insetIconURL: potentiamodinsetIcon,
         featured: true,
-        tags: ['potentia'],
+        tags: ['potentia', 'jokes'],
         extDeveloper: 'GaiaWindWave90 (Editor)'
     },
     {
