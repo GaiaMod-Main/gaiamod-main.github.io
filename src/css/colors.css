@@ -510,13 +510,13 @@ body[coloraccent="VaporWave"] {
     --paint-motion-tertiary: #d94fae;
     --paint-motion-transparent: #ff71cee6;
 
-    --motion-primary-dark: hsla(320; 100%; 62%; 1);
-    --motion-dark-transparent: hsla(320; 100%; 62%; 0.5);
+    --motion-primary-dark: #333333;
+    --motion-dark-transparent: #33333357;
 
-    --extensions-primary: hsla(271; 100%; 70%; 1);
-    --extensions-tertiary: hsla(193; 99%; 50%; 1);
-    --extensions-transparent: hsla(271; 100%; 70%; 0.35);
-    --extensions-light: hsla(193; 99%; 85%; 1);
+    --extensions-primary: hsla(271, 100%, 70%, 1);
+    --extensions-tertiary: hsla(193, 99%, 50%, 1);
+    --extensions-transparent: hsla(271, 100%, 70%, 0.35);
+    --extensions-light: hsla(193, 99%, 85%, 1);
 
     --drop-highlight: #01cdfe;
 

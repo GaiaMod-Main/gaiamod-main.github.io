@@ -52,7 +52,7 @@ const ACCENT_MAP = {
         'motion-primary': 'hsla(325, 60%, 60%, 1)'
     },
 	[ACCENT_HOTPINK]: {
-        'motion-primary': 'FF269A'
+        'motion-primary': '#FF269A'
     },
     [ACCENT_SERENEBLUE]: {
         'motion-primary': 'hsla(261, 100%, 50%, 1)'
@@ -67,7 +67,7 @@ const ACCENT_MAP = {
         'motion-primary': 'hsla(268, 0%, 73%, 1)'
     },
     [ACCENT_BLACK]: {
-        'motion-primary': 'hsla(268, 0%, 24% 1)'
+        'motion-primary': '#000000'
     },
     [ACCENT_RAINBOW]: {
         'motion-primary': '#ff4c4c'
