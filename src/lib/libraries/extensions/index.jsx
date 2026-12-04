@@ -136,7 +136,6 @@ import lilyTempVariablesExtensionIcon from './penguinmod/orgtw/TempVariables2.sv
 
 // more icons so they arent just red when the extension color is not red
 import gsaTempVariablesExtensionIcon from './penguinmod/extensions/tempvariables.svg';
-import gsaColorUtilExtensionIcon from './penguinmod/extensions/colorutil.png';
 import jgIframeExtensionIcon from './penguinmod/extensions/iframe.png';
 import jgExtendedAudioExtensionIcon from './penguinmod/extensions/extendedaudio.png';
 import jgScratchAuthExtensionIcon from './penguinmod/extensions/scratchauth2.svg';
@@ -195,13 +194,16 @@ import pmControlsExpansionExtensionIcon from './penguinmod/extensions/controls_e
 import pmSensingExpansionExtensionIcon from './penguinmod/extensions/sensing_expanded.png';
 import pmOperatorsExpansionExtensionIcon from './penguinmod/extensions/operators_expanded.png';
 
-// default icon if one is not made yet...
-import defaultExtensionIcon from './penguinmod/extensions/placeholder.png';
-
-// um...
+// Deprecated Thumbnails
 import turboBuilderIcon from './gaiamod/turbobuilder.png';
 import turboBuilderDevIcon from './gaiamod/turbobuilder-dev.png';
 import silvxrcatOddMessagesExtensionIcon from './penguinmod/extensions/oddmessages.svg';
+import jgJSONExtensionIcon from './penguinmod/extensions/json.png';
+import gsaColorUtilExtensionIcon from './penguinmod/extensions/colorutil.png';
+
+// default icon if one is not made yet...
+import defaultExtensionIcon from './penguinmod/extensions/placeholder.png';
+
 
 // dinosaurmod
 import luaIcon from './dinosaurmod/lua.png';
