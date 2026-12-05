@@ -829,7 +829,18 @@ const menuItems = [
 	    featured: true,
 	    tags: ['neublamod'],
         extDeveloper: 'Kyle'
-	},
+  /*},
+	{    // this extension is April Fools Exclusive and will only come out every April fools day
+		name: 'April fools',
+	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Aprilfoolsextension/aprilfoolsextension.js',
+	    iconURL: defaultExtensionIcon,
+		description: 'you got banned from neublamod. APRIL FOOLS :).',
+	    customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+	    featured: true,
+	    tags: ['neublamod'],
+        extDeveloper: 'Kyle'
+  */},
     {    //potentiamod 
         name: 'PotentiaMod Stuff',
         extensionId: 'https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTStuff.js',
