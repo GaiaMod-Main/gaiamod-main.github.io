@@ -785,6 +785,17 @@ const menuItems = [
 	    featured: true,
 	    tags: ['neublamod', 'joke'],
         extDeveloper: 'Neublamod'
+	},  
+    {
+        name: 'Neubla Utilities',
+		extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Utilities/Neublautilities.js',
+        description: "Wonderful utility blocks! Created by Blocks from others users.",
+        iconURL: defaultExtensionIcon,
+		customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+		featured: true,
+        tags: ['neublamod'],
+		extDeveloper: 'Neublamod'
 	},
     {    //potentiamod 
         name: 'PotentiaMod Stuff',
