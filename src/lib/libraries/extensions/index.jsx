@@ -10687,6 +10687,17 @@ const menuItems = [
 		isNew: false,
         featured: true
 	},
+	{
+        name: 'NeublaMod Extension Gallery',
+        href: 'https://neubla-mod-extensions-gallery.github.io',
+        extensionId: 'neublamodExtensionLibrary',
+        iconURL: require('../Neublamod/Neublamodgallery.png'),
+        description: 'See all of NeublaMod\'s extensions, even user-submitted. Opens in a new tab.',
+		collaborator: 'Neublamod',
+        tags: ['neublamod', 'library'],
+		isNew: false,
+        featured: true
+	},
     {
 		name: 'Cocrea World Extension Marketplace',
         href: 'https://assets.ccw.site/extensions/',
@@ -10696,7 +10707,7 @@ const menuItems = [
         customInsetColor: '#1C1B25',
 		description: 'see all of gandi-ides extensions. opens in a new tab.',
 		credits: 'gandi ide',
-        tags: ['gandiide']
+        tags: ['gandiide', 'library']
     },
 	{
         name: 'CapivaraMod Extension Gallery',
