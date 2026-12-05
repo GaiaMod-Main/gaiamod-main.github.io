@@ -10384,8 +10384,8 @@ const menuItems = [
         />
     ),
     extensionId: 'claudeai',
-	collaborator: 'Kyle',
-    iconURL: claudeIconURL,
+	collaborator: 'Unknown',
+    iconURL: require('../Othermods/images (3).jpeg'),
 	tags: ['othermods', 'ai'],
     description: (
         <FormattedMessage
