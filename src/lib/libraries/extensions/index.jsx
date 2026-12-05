@@ -765,6 +765,17 @@ const menuItems = [
         extDeveloper: 'Neublamod'
 	},
 	{   
+		name: 'NeublaMod Additions',
+	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/NeublaModAdditions/neublamod-additons.js',
+	    iconURL: require('../Extension images/1000026693.png'),
+		description: 'A simple extension that adds some cool new blocks for NeublaMod (Original from ArkIDE).',
+	    customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+	    featured: true,
+	    tags: ['neublamod'],
+        extDeveloper: 'Kyle'
+	},
+	{   
 		name: 'Color Plus',
 	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Colorplus/colorplus.js',
 	    iconURL: require('../Extension images/Colorplus.svg'),
@@ -773,7 +784,7 @@ const menuItems = [
         insetIconURL: neublamodicon,
 	    featured: true,
 	    tags: ['neublamod'],
-        extDeveloper: 'Neublamod'
+        extDeveloper: 'Kyle'
 	},
 	{   
 		name: 'Block Shapes',
@@ -784,7 +795,7 @@ const menuItems = [
         insetIconURL: neublamodicon,
 	    featured: true,
 	    tags: ['neublamod', 'joke'],
-        extDeveloper: 'Neublamod'
+        extDeveloper: 'Kyle'
 	},  
     {
         name: 'Neubla Utilities',
@@ -795,7 +806,7 @@ const menuItems = [
         insetIconURL: neublamodicon,
 		featured: true,
         tags: ['neublamod'],
-		extDeveloper: 'Neublamod'
+		extDeveloper: 'Kyle'
 	},
 	{   
 		name: 'NeublaGpt',
@@ -806,7 +817,7 @@ const menuItems = [
         insetIconURL: neublamodicon,
 	    featured: true,
 	    tags: ['neublamod', 'ai'],
-        extDeveloper: 'Neublamod'
+        extDeveloper: 'Kyle'
 	},
     {    //potentiamod 
         name: 'PotentiaMod Stuff',
