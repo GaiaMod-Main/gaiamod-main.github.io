@@ -19,6 +19,7 @@ import * as accentCottonCandy from './accent/cottoncandy';
 import * as accentRainbow from './accent/rainbow';
 import * as accentHotFuse from './accent/hotfuse';
 import * as accentNitroFire from './accent/nitrofire';
+import * as accentBlack from './accents/black.js';
 
 import * as accentGreenTea from './accent/greentea';
 import * as accentPaleBlue from './accent/paleblue';
@@ -117,6 +118,7 @@ const ACCENT_RAINBOW = 'rainbow';
 const ACCENT_COTTON_CANDY = 'cottoncandy'; //unique
 const ACCENT_HOT_FUSE = 'hfse'; //unique
 const ACCENT_NITRO_FIRE = 'nitro'; //unique
+const ACCENT_BLACK = 'black'; //NeublaMod
 const ACCENT_OMNIBLUE = 'omnimax'; //LOL From my deleted MistWarp mod.
 const ACCENT_GREEN_TEA = 'greentea'; //Bilup
 const ACCENT_PALE_BLUE = 'paleblue'; //Bilup
@@ -174,6 +176,7 @@ const ACCENT_MAP = {
     [ACCENT_RAINBOW]: accentRainbow,
     [ACCENT_HOT_FUSE]: accentHotFuse,
     [ACCENT_NITRO_FIRE]: accentNitroFire,
+    [ACCENT_BLACK]: accentBlack,
     [ACCENT_OMNIBLUE]: accentOmniBlue,
     [ACCENT_COTTON_CANDY]: accentCottonCandy,
 	[ACCENT_GREEN_TEA]: accentGreenTea,
@@ -219,7 +222,7 @@ const ACCENT_MAP = {
 const ACCENT_GROUPS = [
     {
         label: {id: 'tw.accentGroup.colorsOriginal', defaultMessage: 'Original Colors'},
-        accents: ['indigo', 'magenta', 'pink', 'orange', 'yellow', 'green', 'red', 'purple', 'blue']
+        accents: ['indigo', 'magenta', 'pink', 'orange', 'yellow', 'green', 'red', 'purple', 'blue', 'black']
     },
     {
         label: {id: 'tw.accentGroup.colorsSpecial', defaultMessage: 'Special Colors'},
@@ -291,6 +294,11 @@ const AccentOptions = defineMessages({
         defaultMessage: 'Lime',
         description: 'Name of the lime green color scheme. Matches DinosaurMod.',
         id: 'tw.accent.lime'
+    },
+	[ACCENT_BLACK]: {
+        defaultMessage: 'Black',
+        description: 'Black accent color.',
+        id: 'tw.accent.black'
     },
 	[ACCENT_FUCHSIA]: {
         defaultMessage: 'Fuchsia',
@@ -799,6 +807,7 @@ export {
     ACCENT_RAINBOW,
     ACCENT_COTTON_CANDY,
     ACCENT_NITRO_FIRE,
+    ACCENT_BLACK,
     ACCENT_HOT_FUSE,
 	ACCENT_CUSTOM,
     ACCENT_MAP,
