@@ -776,7 +776,7 @@ const menuItems = [
         extDeveloper: 'Neublamod'
 	},
 	{   
-		name: "Block Shapes",
+		name: 'Block Shapes',
 	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Blocksandshapes/Blockshapes.js',
 	    iconURL: require('../Extension images/Blockshapes.png'),
 		description: "just shaped blocks",
@@ -796,6 +796,17 @@ const menuItems = [
 		featured: true,
         tags: ['neublamod'],
 		extDeveloper: 'Neublamod'
+	},
+	{   
+		name: 'NeublaGpt',
+	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/NeublaGpt/neublagpt.js',
+	    iconURL: require('../Extension images/NbGpt.png'),
+		description: "A NebulaMod modification of GaiaGPT / logise1123's Pang AI with more prompts.",
+	    customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+	    featured: true,
+	    tags: ['neublamod', 'ai'],
+        extDeveloper: 'Neublamod'
 	},
     {    //potentiamod 
         name: 'PotentiaMod Stuff',
