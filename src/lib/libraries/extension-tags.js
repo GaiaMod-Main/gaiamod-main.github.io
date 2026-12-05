@@ -54,6 +54,7 @@ export default [
     { tag: 'extcreate', intlLabel: messages.ExtensionCreators },
     { tag: 'divider2', intlLabel: messages.scratch, type: 'divider' },
 	{type: 'subtitle', intlLabel: "Statuses"},
+    { tag: 'custom', intlLabel: messages.Individual },
     { tag: 'new', intlLabel: messages.new },
     { tag: 'disabled', intlLabel: messages.disabled },
     { tag: 'comingsoon', intlLabel: messages.comingsoon },
