@@ -10375,8 +10375,29 @@ const menuItems = [
         description: 'no description provided :(.',
         credits: 'Dalelane',
         featured: true
-    },
-	{
+	 },
+	 {      name: (
+        <FormattedMessage
+            defaultMessage="Claude AI"
+            description="Name for the Claude AI extension"
+            id="gui.extension.claudeai.name"
+        />
+    ),
+    extensionId: 'claudeai',
+	collaborator: 'Kyle',
+    iconURL: claudeIconURL,
+	tags: ['othermods', 'ai'],
+    description: (
+        <FormattedMessage
+            defaultMessage="Talk to Anthropic's Claude models directly in your project."
+            description="Description for the Claude AI extension"
+            id="gui.extension.claudeai.description"
+        />
+    ),
+    featured: true,
+    internetConnectionRequired: true
+     },
+	 {
         name: 'OneGpio Arduino',
         extensionId: 'onegpioArduino',
         collaborator: 'Mr. Y\'s Lab',
