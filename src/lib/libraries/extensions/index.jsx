@@ -819,6 +819,17 @@ const menuItems = [
 	    tags: ['neublamod', 'ai'],
         extDeveloper: 'Kyle'
 	},
+	{   
+		name: 'Timers Expanded',
+	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Timersexpanded/timers.js',
+	    iconURL: require('../Extension images/Timersexpanded.jpg'),
+		description: 'More Timers!',
+	    customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+	    featured: true,
+	    tags: ['neublamod'],
+        extDeveloper: 'Kyle'
+	},
     {    //potentiamod 
         name: 'PotentiaMod Stuff',
         extensionId: 'https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTStuff.js',
