@@ -23,10 +23,15 @@ jobs:
     - name: Setup GitHub Pages
       id: pages
       uses: actions/configure-pages@v1
-    - name: Install Node.js
-      uses: actions/setup-node@v3
+    - name: Install pnpm
+      uses: pnpm/action-setup@v4
       with:
-        node-version: 16.x
+        version: 12
+    - name: Install Node.js
+      uses: actions/setup-node@v6.0.0
+      with:
+        node-version: 24
+        cache: 'pnpm'
     - name: Install dependencies and build site
       run: npm i -g pnpm@v6 && pnpm up && pnpm i --shamefully-hoist --force && NODE_ENV="production" webpack --bail
     - name: Upload artifact 
