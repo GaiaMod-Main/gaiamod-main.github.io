@@ -840,7 +840,7 @@ const menuItems = [
         iconURL: 'https://gaiawindwave90.github.io/gm-extensions/images/GaiaWindWave90/GaiaBlocks.svg',
 		insetIconURL: require('../extensions/gaiamod/gaiamod_icon.png'),
         customInsetColor: '#2D2DD2',
-        tags: ['gaiamod', 'ai'],
+        tags: ['gaiamod'],
 		gaiaModRequired: true,
         description: 'Wonderful utility blocks!',
         featured: true
